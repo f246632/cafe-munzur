@@ -1,0 +1,100 @@
+CAFÈ Munzur - Image Download Log
+===================================
+Date: 2025-10-25
+Total Images: 8 unique images (21 files across 3 size variants)
+
+FOLDER STRUCTURE
+----------------
+/images/
+  ├── source/        - Original and full resolution images
+  ├── optimized/     - Web-optimized images (hero: 1920x1080, gallery: 800x600)
+  └── thumbnails/    - Thumbnail versions (400x300)
+
+DOWNLOADED IMAGES
+-----------------
+
+1. HERO IMAGE
+   File: hero-1.jpg
+   Purpose: Main hero/banner image
+   Sizes:
+   - Optimized: 900KB (1920x1080) - /optimized/hero-1.jpg
+   - Thumbnail: 38KB (400x300) - /thumbnails/hero-1-thumb.jpg
+   - Full: 900KB (1920x1080) - /source/hero-1-full.jpg
+   - Original: 41KB (426x240) - /source/hero-1-original.jpg
+   URL: https://lh3.googleusercontent.com/.../w1920-h1080-k-no
+
+2. GALLERY IMAGE 1
+   File: gallery-1.jpg
+   Sizes:
+   - Optimized: 89KB (800x600) - /optimized/gallery-1.jpg
+   - Thumbnail: 30KB (400x300) - /thumbnails/gallery-1-thumb.jpg
+   - Full: 621KB (1920x1080) - /source/gallery-1-full.jpg
+   URL: https://lh3.googleusercontent.com/.../w800-h600-k-no
+
+3. GALLERY IMAGE 2
+   File: gallery-2.jpg
+   Sizes:
+   - Optimized: 102KB (800x600) - /optimized/gallery-2.jpg
+   - Thumbnail: 37KB (400x300) - /thumbnails/gallery-2-thumb.jpg
+   - Full: 249KB (1920x1080) - /source/gallery-2-full.jpg
+   URL: https://lh3.googleusercontent.com/.../w800-h600-k-no
+
+4. GALLERY IMAGE 3
+   File: gallery-3.jpg
+   Sizes:
+   - Optimized: 33KB (800x600) - /optimized/gallery-3.jpg
+   - Thumbnail: 13KB (400x300) - /thumbnails/gallery-3-thumb.jpg
+   - Full: 60KB (1920x1080) - /source/gallery-3-full.jpg
+   URL: https://lh3.googleusercontent.com/.../w800-h600-k-no
+
+5. GALLERY IMAGE 4
+   File: gallery-4.jpg
+   Sizes:
+   - Optimized: 55KB (800x600) - /optimized/gallery-4.jpg
+   - Thumbnail: 20KB (400x300) - /thumbnails/gallery-4-thumb.jpg
+   - Full: 98KB (1920x1080) - /source/gallery-4-full.jpg
+   URL: https://lh3.googleusercontent.com/.../w800-h600-k-no
+
+6. GALLERY IMAGE 5
+   File: gallery-5.jpg
+   Sizes:
+   - Optimized: 110KB (800x600) - /optimized/gallery-5.jpg
+   - Thumbnail: 36KB (400x300) - /thumbnails/gallery-5-thumb.jpg
+   - Full: 347KB (1920x1080) - /source/gallery-5-full.jpg
+   URL: https://lh3.googleusercontent.com/.../w800-h600-k-no
+
+7. GALLERY IMAGE 6
+   File: gallery-6.jpg
+   Sizes:
+   - Optimized: 118KB (800x600) - /optimized/gallery-6.jpg
+   - Thumbnail: 39KB (400x300) - /thumbnails/gallery-6-thumb.jpg
+   - Full: 346KB (1920x1080) - /source/gallery-6-full.jpg
+   URL: https://lh3.googleusercontent.com/.../w800-h600-k-no
+
+OPTIMIZATION SUMMARY
+--------------------
+- Hero images: Optimized at 1920x1080 for full-width banners
+- Gallery images: Optimized at 800x600 for web display
+- Thumbnails: All images at 400x300 for previews/mobile
+- All images kept original aspect ratio with Google's "k-no" parameter
+
+FILE SIZE BREAKDOWN
+-------------------
+Optimized folder: 1.4MB (7 files)
+Thumbnails folder: 232KB (7 files)
+Source folder: 2.7MB (8 files)
+Total: 4.3MB (21 files)
+
+USAGE RECOMMENDATIONS
+---------------------
+- Use /optimized/ images for main website display
+- Use /thumbnails/ for mobile views, previews, or lazy loading placeholders
+- Keep /source/ as backup or for high-quality print materials
+- Consider implementing lazy loading with thumbnails first, then loading optimized versions
+
+NOTES
+-----
+- All images successfully downloaded from Google Photos CDN
+- Images are cafe interior, food, and ambiance shots
+- URLs modified to request specific sizes (w= width, h= height parameters)
+- Original quality maintained with "k-no" parameter (no compression)
